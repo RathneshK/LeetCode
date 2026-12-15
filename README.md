@@ -33,10 +33,12 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | ------- |
 | [0054-spiral-matrix](https://github.com/RathneshK/LeetCode/tree/master/0054-spiral-matrix) |
 | [1054-distant-barcodes](https://github.com/RathneshK/LeetCode/tree/master/1054-distant-barcodes) |
+| [3923-minimum-generations-to-target-point](https://github.com/RathneshK/LeetCode/tree/master/3923-minimum-generations-to-target-point) |
 ## Hash Table
 |  |
 | ------- |
 | [1054-distant-barcodes](https://github.com/RathneshK/LeetCode/tree/master/1054-distant-barcodes) |
+| [3923-minimum-generations-to-target-point](https://github.com/RathneshK/LeetCode/tree/master/3923-minimum-generations-to-target-point) |
 ## Greedy
 |  |
 | ------- |
@@ -77,4 +79,5 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/RathneshK/LeetCode/tree/master/0054-spiral-matrix) |
+| [3923-minimum-generations-to-target-point](https://github.com/RathneshK/LeetCode/tree/master/3923-minimum-generations-to-target-point) |
 <!---LeetCode Topics End-->
