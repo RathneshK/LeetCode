@@ -52,4 +52,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1054-distant-barcodes](https://github.com/RathneshK/LeetCode/tree/master/1054-distant-barcodes) |
+## Linked List
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/RathneshK/LeetCode/tree/master/0234-palindrome-linked-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/RathneshK/LeetCode/tree/master/0234-palindrome-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/RathneshK/LeetCode/tree/master/0234-palindrome-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/RathneshK/LeetCode/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
