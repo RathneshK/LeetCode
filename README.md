@@ -28,4 +28,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/RathneshK/LeetCode/tree/master/0257-binary-tree-paths) |
+## Array
+|  |
+| ------- |
+| [1054-distant-barcodes](https://github.com/RathneshK/LeetCode/tree/master/1054-distant-barcodes) |
+## Hash Table
+|  |
+| ------- |
+| [1054-distant-barcodes](https://github.com/RathneshK/LeetCode/tree/master/1054-distant-barcodes) |
+## Greedy
+|  |
+| ------- |
+| [1054-distant-barcodes](https://github.com/RathneshK/LeetCode/tree/master/1054-distant-barcodes) |
+## Sorting
+|  |
+| ------- |
+| [1054-distant-barcodes](https://github.com/RathneshK/LeetCode/tree/master/1054-distant-barcodes) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1054-distant-barcodes](https://github.com/RathneshK/LeetCode/tree/master/1054-distant-barcodes) |
+## Counting
+|  |
+| ------- |
+| [1054-distant-barcodes](https://github.com/RathneshK/LeetCode/tree/master/1054-distant-barcodes) |
 <!---LeetCode Topics End-->
