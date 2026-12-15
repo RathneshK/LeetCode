@@ -6,9 +6,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0257-binary-tree-paths](https://github.com/RathneshK/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0401-binary-watch](https://github.com/RathneshK/LeetCode/tree/master/0401-binary-watch) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0401-binary-watch](https://github.com/RathneshK/LeetCode/tree/master/0401-binary-watch) |
+## String
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/RathneshK/LeetCode/tree/master/0257-binary-tree-paths) |
+## Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/RathneshK/LeetCode/tree/master/0257-binary-tree-paths) |
+## Depth-First Search
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/RathneshK/LeetCode/tree/master/0257-binary-tree-paths) |
+## Binary Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/RathneshK/LeetCode/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
