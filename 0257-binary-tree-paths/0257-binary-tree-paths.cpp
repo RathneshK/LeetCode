@@ -21,7 +21,7 @@ public:
 
     vector<string> binaryTreePaths(TreeNode* root) {
         vector<string> paths;
-        if(root) dfs(root, paths, "");
+        dfs(root, paths, "");
         return paths; 
     }
 };
