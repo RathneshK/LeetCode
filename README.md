@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/RathneshK/LeetCode/tree/master/0054-spiral-matrix) |
 | [1054-distant-barcodes](https://github.com/RathneshK/LeetCode/tree/master/1054-distant-barcodes) |
 ## Hash Table
 |  |
@@ -68,4 +69,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/RathneshK/LeetCode/tree/master/0234-palindrome-linked-list) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/RathneshK/LeetCode/tree/master/0054-spiral-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/RathneshK/LeetCode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
