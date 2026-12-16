@@ -84,6 +84,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/RathneshK/LeetCode/tree/master/0176-second-highest-salary) |
+| [0178-rank-scores](https://github.com/RathneshK/LeetCode/tree/master/0178-rank-scores) |
 | [0180-consecutive-numbers](https://github.com/RathneshK/LeetCode/tree/master/0180-consecutive-numbers) |
 | [0183-customers-who-never-order](https://github.com/RathneshK/LeetCode/tree/master/0183-customers-who-never-order) |
 | [0197-rising-temperature](https://github.com/RathneshK/LeetCode/tree/master/0197-rising-temperature) |
