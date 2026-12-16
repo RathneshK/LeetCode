@@ -83,6 +83,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/RathneshK/LeetCode/tree/master/0176-second-highest-salary) |
 | [0183-customers-who-never-order](https://github.com/RathneshK/LeetCode/tree/master/0183-customers-who-never-order) |
 | [0577-employee-bonus](https://github.com/RathneshK/LeetCode/tree/master/0577-employee-bonus) |
 <!---LeetCode Topics End-->
