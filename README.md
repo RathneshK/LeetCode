@@ -80,4 +80,8 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | ------- |
 | [0054-spiral-matrix](https://github.com/RathneshK/LeetCode/tree/master/0054-spiral-matrix) |
 | [3923-minimum-generations-to-target-point](https://github.com/RathneshK/LeetCode/tree/master/3923-minimum-generations-to-target-point) |
+## Database
+|  |
+| ------- |
+| [0183-customers-who-never-order](https://github.com/RathneshK/LeetCode/tree/master/0183-customers-who-never-order) |
 <!---LeetCode Topics End-->
