@@ -33,6 +33,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | ------- |
 | [0054-spiral-matrix](https://github.com/RathneshK/LeetCode/tree/master/0054-spiral-matrix) |
 | [1054-distant-barcodes](https://github.com/RathneshK/LeetCode/tree/master/1054-distant-barcodes) |
+| [3592-inverse-coin-change](https://github.com/RathneshK/LeetCode/tree/master/3592-inverse-coin-change) |
 | [3923-minimum-generations-to-target-point](https://github.com/RathneshK/LeetCode/tree/master/3923-minimum-generations-to-target-point) |
 ## Hash Table
 |  |
@@ -91,4 +92,8 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0577-employee-bonus](https://github.com/RathneshK/LeetCode/tree/master/0577-employee-bonus) |
 | [0595-big-countries](https://github.com/RathneshK/LeetCode/tree/master/0595-big-countries) |
 | [1683-invalid-tweets](https://github.com/RathneshK/LeetCode/tree/master/1683-invalid-tweets) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3592-inverse-coin-change](https://github.com/RathneshK/LeetCode/tree/master/3592-inverse-coin-change) |
 <!---LeetCode Topics End-->
